@@ -1,0 +1,24 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Data & local artifacts
+*.h5
+*.h5ad
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.zip
+.DS_Store
+.venv/
+venv/
